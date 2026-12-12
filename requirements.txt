@@ -1,0 +1,13 @@
+# Smart Wheelchair Navigation Assistance Dependencies
+# Compatible with Windows (CPU/CUDA) and macOS (Apple Silicon MPS / CPU)
+
+numpy>=1.26.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+scipy>=1.11.0
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics>=8.3.0
+transformers>=4.40.0
+supervision>=0.25.0
+trackers==2.7.1
